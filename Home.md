@@ -1,1 +1,1 @@
-Welcome to the seckill wiki!
+redis秒杀系统设计
